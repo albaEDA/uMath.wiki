@@ -1,0 +1,1 @@
+© Aaron Kelly, 2017 - uMath foundation.
